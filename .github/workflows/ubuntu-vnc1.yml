@@ -26,3 +26,13 @@ jobs:
           nohup ~/noVNC/utils/launch.sh --vnc localhost:5901 --listen 6080 &
           sleep 10
           nohup ssh -o StrictHostKeyChecking=no -R 80:localhost:6080 serveo.net &
+
+      - name: Show connection info
+        run: |
+          echo "............................................................."
+          echo " vnc pasword = 123456"
+          echo "............................................................."
+        
+        
+
+          
